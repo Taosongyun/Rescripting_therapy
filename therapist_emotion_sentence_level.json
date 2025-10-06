@@ -1,0 +1,1556 @@
+[
+  {
+    "start_sec":0.0,
+    "end_sec":12.0,
+    "emotion":"neutral",
+    "text":"My name is Alex Howard. For nearly 20 years, I've been a therapist here in London.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":12.0,
+    "end_sec":20.0,
+    "emotion":"happy",
+    "text":"I am deeply passionate about helping people make real, positive change in their lives.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":20.0,
+    "end_sec":26.0,
+    "emotion":"neutral",
+    "text":"Having been through therapy myself at different stages of my own life, I know how transformative",
+    "confidence":"high"
+  },
+  {
+    "start_sec":26.0,
+    "end_sec":34.0,
+    "emotion":"neutral",
+    "text":"it can be. That's why I started in therapy, a series that follows the stories of brave participants",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":34.0,
+    "end_sec":42.0,
+    "emotion":"neutral",
+    "text":"as they go on therapeutic journeys with me. Join us as we go behind the scenes",
+    "confidence":"high"
+  },
+  {
+    "start_sec":42.0,
+    "end_sec":48.0,
+    "emotion":"sad",
+    "text":"as people grapple with issues like depression, anxiety and chronic illness",
+    "confidence":"high"
+  },
+  {
+    "start_sec":48.0,
+    "end_sec":55.0,
+    "emotion":"neutral",
+    "text":"and join my mission to break the stigma around mental health and asking for help.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":56.0,
+    "end_sec":60.0,
+    "emotion":"neutral",
+    "text":"This is in therapy with me, Alex Howard.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":254.0,
+    "end_sec":265.0,
+    "emotion":"happy",
+    "text":"Well Casey, welcome. I'm really happy that you're here.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":265.0,
+    "end_sec":269.0,
+    "emotion":"neutral",
+    "text":"I've heard a few little bits and pieces from Oliver and Rachel",
+    "confidence":"high"
+  },
+  {
+    "start_sec":269.0,
+    "end_sec":274.0,
+    "emotion":"happy",
+    "text":"but I think a great starting point is I'd love to hear from you while you're here,",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":274.0,
+    "end_sec":278.0,
+    "emotion":"neutral",
+    "text":"what you hope to get from the time that we have together.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":363.0,
+    "end_sec":365.0,
+    "emotion":"neutral",
+    "text":"And it was a psychiatrist another.",
+    "confidence":"low"
+  },
+  {
+    "start_sec":402.0,
+    "end_sec":409.0,
+    "emotion":"neutral",
+    "text":"So it sounds like you had a big strategy of trying to think your way to a feeling of calmness.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":409.0,
+    "end_sec":412.0,
+    "emotion":"neutral",
+    "text":"We're trying to think your way to a feeling of safety.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":412.0,
+    "end_sec":417.0,
+    "emotion":"fear",
+    "text":"Like if I can rationalize it enough in my mind then I'll feel safe.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":417.0,
+    "end_sec":419.0,
+    "emotion":"sad",
+    "text":"And I never could.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":419.0,
+    "end_sec":421.0,
+    "emotion":"neutral",
+    "text":"But also I'm interested at this point.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":421.0,
+    "end_sec":425.0,
+    "emotion":"fear",
+    "text":"It sounds like the primary issue was anxiety.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":425.0,
+    "end_sec":427.0,
+    "emotion":"neutral",
+    "text":"You mentioned anxiety and depression.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":427.0,
+    "end_sec":428.0,
+    "emotion":"neutral",
+    "text":"Yeah.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":428.0,
+    "end_sec":432.0,
+    "emotion":"neutral",
+    "text":"Where was the depression or a result of the severity of the anxiety?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":460.0,
+    "end_sec":461.0,
+    "emotion":"neutral",
+    "text":"In what way?",
+    "confidence":"high"
+  },
+  {
+    "start_sec":506.0,
+    "end_sec":514.0,
+    "emotion":"neutral",
+    "text":"Yeah, it sounds like you wanted to be heard and seen like there was something around your emotional needs as a child.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":514.0,
+    "end_sec":516.0,
+    "emotion":"sad",
+    "text":"Not being seen, not being heard.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":516.0,
+    "end_sec":522.0,
+    "emotion":"sad",
+    "text":"And ultimately the consequence of that, it sounds like you didn't feel emotionally held and emotionally safe.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":522.0,
+    "end_sec":527.0,
+    "emotion":"neutral",
+    "text":"And so the way that you dealt with that was by going to your mind to escape your feelings.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":527.0,
+    "end_sec":528.0,
+    "emotion":"neutral",
+    "text":"Yeah.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":528.0,
+    "end_sec":533.0,
+    "emotion":"neutral",
+    "text":"So it was like, I have all these things that are happening in my body, my emotions, my feelings.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":533.0,
+    "end_sec":535.0,
+    "emotion":"fear",
+    "text":"They don't feel safe.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":535.0,
+    "end_sec":536.0,
+    "emotion":"neutral",
+    "text":"They don't feel held.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":536.0,
+    "end_sec":537.0,
+    "emotion":"neutral",
+    "text":"So I've got to go up here.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":537.0,
+    "end_sec":541.0,
+    "emotion":"sad",
+    "text":"And so you increasingly learn a strategy of disconnecting emotionally.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":541.0,
+    "end_sec":553.0,
+    "emotion":"fear",
+    "text":"The problem is that's a perfect recipe for anxiety because the part of the resolution to anxiety is coming into the body and feeling the safety that's there inside of ourselves.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":553.0,
+    "end_sec":557.0,
+    "emotion":"sad",
+    "text":"But when we try to think our way there, we get further and further away from it.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":557.0,
+    "end_sec":562.0,
+    "emotion":"fear",
+    "text":"And we get more anxious than we try and think and it becomes a sort of self perpetuating cycle.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":565.0,
+    "end_sec":570.0,
+    "emotion":"neutral",
+    "text":"So understanding things that happened as a child is important to us to a point.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":570.0,
+    "end_sec":573.0,
+    "emotion":"neutral",
+    "text":"But it won't actually, it's not going to change anything.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":573.0,
+    "end_sec":582.0,
+    "emotion":"neutral",
+    "text":"What's going to change things is changing how you relate to yourself in terms of your emotions and your thoughts and your life, how you relate to yourself now.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":582.0,
+    "end_sec":584.0,
+    "emotion":"neutral",
+    "text":"That's the piece that really is what matters to us.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":584.0,
+    "end_sec":585.0,
+    "emotion":"neutral",
+    "text":"Yeah.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":586.0,
+    "end_sec":596.0,
+    "emotion":"neutral",
+    "text":"Talk to me a bit more about just how sort of life sort of evolved them from your 20s into 30s and just sort of the key sort of beats and moments, particularly in terms of your mental health.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":611.0,
+    "end_sec":615.0,
+    "emotion":"neutral",
+    "text":"What were you doing in terms of sort of vocation and that sort of thing?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":652.0,
+    "end_sec":653.0,
+    "emotion":"neutral",
+    "text":"I wanted fame.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":653.0,
+    "end_sec":655.0,
+    "emotion":"neutral",
+    "text":"Because your value as a human being was tied to your achievements.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":786.0,
+    "end_sec":788.0,
+    "emotion":"neutral",
+    "text":"And then what happened when the baby came?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":857.0,
+    "end_sec":862.0,
+    "emotion":"neutral",
+    "text":"And so just to complete the narrative to now.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":862.0,
+    "end_sec":868.0,
+    "emotion":"fear",
+    "text":"So the anxiety became more fixated towards your daughter.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":868.0,
+    "end_sec":873.0,
+    "emotion":"neutral",
+    "text":"It was still sort of impacting but not as...",
+    "confidence":"high"
+  },
+  {
+    "start_sec":873.0,
+    "end_sec":877.0,
+    "emotion":"neutral",
+    "text":"But you have more tools, let's say, just sort of catch me up to sort of...",
+    "confidence":"high"
+  },
+  {
+    "start_sec":926.0,
+    "end_sec":933.0,
+    "emotion":"sad",
+    "text":"So it sounds to me like the depression has been a consequence of the hopelessness",
+    "confidence":"high"
+  },
+  {
+    "start_sec":933.0,
+    "end_sec":936.0,
+    "emotion":"fear",
+    "text":"of not knowing what else to do to deal with the anxiety.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":936.0,
+    "end_sec":940.0,
+    "emotion":"neutral",
+    "text":"So as opposed to being its own unique issue in of itself,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":940.0,
+    "end_sec":945.0,
+    "emotion":"neutral",
+    "text":"it sounds like it's more been a consequence of what's gone on with the anxiety.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":945.0,
+    "end_sec":947.0,
+    "emotion":"sad",
+    "text":"I'm a very depressed now.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1054.0,
+    "end_sec":1062.0,
+    "emotion":"neutral",
+    "text":"I'm really interested in what your relationship with yourself is like.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1062.0,
+    "end_sec":1066.0,
+    "emotion":"neutral",
+    "text":"And this sort of ongoing feeling through your life,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1066.0,
+    "end_sec":1071.0,
+    "emotion":"sad",
+    "text":"of not feeling seen and not feeling heard, not feeling held by other people.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1071.0,
+    "end_sec":1074.0,
+    "emotion":"neutral",
+    "text":"And often when there's a significant wound about that,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1074.0,
+    "end_sec":1076.0,
+    "emotion":"neutral",
+    "text":"it also manifests in how we are with ourselves.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1076.0,
+    "end_sec":1079.0,
+    "emotion":"neutral",
+    "text":"You've also spoken about that sort of inner critic,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1079.0,
+    "end_sec":1081.0,
+    "emotion":"angry",
+    "text":"sort of judgmental voice towards you.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1081.0,
+    "end_sec":1084.0,
+    "emotion":"neutral",
+    "text":"So I'm just, I'd be interested to sort of hear a bit more like,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1084.0,
+    "end_sec":1089.0,
+    "emotion":"neutral",
+    "text":"at this point with you're at this sort of big transformational point in your life,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1089.0,
+    "end_sec":1094.0,
+    "emotion":"neutral",
+    "text":"where things that have sort of given you a sense of familiarity and a sense of purpose",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1094.0,
+    "end_sec":1099.0,
+    "emotion":"neutral",
+    "text":"and a sense of kind of belonging in a sense of being changing.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1099.0,
+    "end_sec":1104.0,
+    "emotion":"neutral",
+    "text":"And yeah, I'm just sort of curious as you reflect on it now,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1104.0,
+    "end_sec":1106.0,
+    "emotion":"neutral",
+    "text":"like what comes up in terms of,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1106.0,
+    "end_sec":1109.0,
+    "emotion":"neutral",
+    "text":"do you feel that you're being kind towards yourself?",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1109.0,
+    "end_sec":1112.0,
+    "emotion":"neutral",
+    "text":"Do you feel you're being cruel towards yourself?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1112.0,
+    "end_sec":1113.0,
+    "emotion":"neutral",
+    "text":"Like what?",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1124.0,
+    "end_sec":1130.0,
+    "emotion":"neutral",
+    "text":"How does that manifest in your life?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1130.0,
+    "end_sec":1132.0,
+    "emotion":"neutral",
+    "text":"Like what's the,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1132.0,
+    "end_sec":1137.0,
+    "emotion":"neutral",
+    "text":"like if I was to be living in your mind and your heart and your body,",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1137.0,
+    "end_sec":1139.0,
+    "emotion":"neutral",
+    "text":"how would I experience that?",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1157.0,
+    "end_sec":1160.0,
+    "emotion":"neutral",
+    "text":"Who does she love?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1172.0,
+    "end_sec":1177.0,
+    "emotion":"neutral",
+    "text":"That's a really interesting, um, point though,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1177.0,
+    "end_sec":1181.0,
+    "emotion":"sad",
+    "text":"because you hate yourself, but you don't know who you are.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1181.0,
+    "end_sec":1183.0,
+    "emotion":"neutral",
+    "text":"So how do you know who to hate?",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1215.0,
+    "end_sec":1220.0,
+    "emotion":"happy",
+    "text":"The impression I get is that you've really mastered,",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1220.0,
+    "end_sec":1223.0,
+    "emotion":"neutral",
+    "text":"and I'm sure no one's perfect as a mother,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1223.0,
+    "end_sec":1226.0,
+    "emotion":"neutral",
+    "text":"but you've really invested your heart and your energy",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1226.0,
+    "end_sec":1228.0,
+    "emotion":"neutral",
+    "text":"in being there for your kids,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1228.0,
+    "end_sec":1230.0,
+    "emotion":"happy",
+    "text":"and being loving and being attentive,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1230.0,
+    "end_sec":1233.0,
+    "emotion":"neutral",
+    "text":"and it doesn't mean you've always got it right,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1233.0,
+    "end_sec":1236.0,
+    "emotion":"neutral",
+    "text":"but your intention has been to get it right.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1238.0,
+    "end_sec":1241.0,
+    "emotion":"neutral",
+    "text":"So doing a great job as a parent doesn't mean",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1241.0,
+    "end_sec":1243.0,
+    "emotion":"neutral",
+    "text":"your children don't struggle.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1243.0,
+    "end_sec":1246.0,
+    "emotion":"neutral",
+    "text":"The question is do your children know that they're loved?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1246.0,
+    "end_sec":1248.0,
+    "emotion":"neutral",
+    "text":"They definitely know that.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1248.0,
+    "end_sec":1251.0,
+    "emotion":"neutral",
+    "text":"That's all one can do, ultimately I think, as a parent.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1251.0,
+    "end_sec":1253.0,
+    "emotion":"neutral",
+    "text":"One can do their best in other ways,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1253.0,
+    "end_sec":1255.0,
+    "emotion":"neutral",
+    "text":"but that's the, as you say,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1255.0,
+    "end_sec":1256.0,
+    "emotion":"neutral",
+    "text":"that's the key to the kingdom,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1256.0,
+    "end_sec":1259.0,
+    "emotion":"neutral",
+    "text":"like that's the heart of it.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1259.0,
+    "end_sec":1261.0,
+    "emotion":"neutral",
+    "text":"I think what needs to happen",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1261.0,
+    "end_sec":1263.0,
+    "emotion":"neutral",
+    "text":"at this next chapter of your life",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1263.0,
+    "end_sec":1266.0,
+    "emotion":"neutral",
+    "text":"is you mastering how to be",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1266.0,
+    "end_sec":1272.0,
+    "emotion":"happy",
+    "text":"that loving, attentive, kind figure for yourself.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1276.0,
+    "end_sec":1280.0,
+    "emotion":"neutral",
+    "text":"It has to be important enough,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1280.0,
+    "end_sec":1282.0,
+    "emotion":"neutral",
+    "text":"that it has to be the focus",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1282.0,
+    "end_sec":1285.0,
+    "emotion":"neutral",
+    "text":"that if you think of how challenging it would have been",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1285.0,
+    "end_sec":1287.0,
+    "emotion":"neutral",
+    "text":"times as a mother,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1287.0,
+    "end_sec":1289.0,
+    "emotion":"neutral",
+    "text":"has been at times as a mother,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1289.0,
+    "end_sec":1292.0,
+    "emotion":"neutral",
+    "text":"it sounds like you've begun to realize",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1292.0,
+    "end_sec":1294.0,
+    "emotion":"neutral",
+    "text":"that's what you need at this chapter,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1294.0,
+    "end_sec":1299.0,
+    "emotion":"happy",
+    "text":"and there's a growing motivation and wish to do that,",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1299.0,
+    "end_sec":1301.0,
+    "emotion":"neutral",
+    "text":"and you're sat here saying,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1301.0,
+    "end_sec":1304.0,
+    "emotion":"fear",
+    "text":"I think, help, I don't quite know how to do it.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1304.0,
+    "end_sec":1306.0,
+    "emotion":"neutral",
+    "text":"But I think what's important,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1306.0,
+    "end_sec":1309.0,
+    "emotion":"happy",
+    "text":"like for our sort of the beginning of our journey together,",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1309.0,
+    "end_sec":1313.0,
+    "emotion":"neutral",
+    "text":"is figuring out, it's like having a map",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1313.0,
+    "end_sec":1316.0,
+    "emotion":"neutral",
+    "text":"of like a hundred different paths we can go down,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1316.0,
+    "end_sec":1318.0,
+    "emotion":"neutral",
+    "text":"and I think what's important at this point",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1318.0,
+    "end_sec":1321.0,
+    "emotion":"neutral",
+    "text":"is we're clear what's the journey that we're going on,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1321.0,
+    "end_sec":1324.0,
+    "emotion":"neutral",
+    "text":"and it feels to me that the core of this journey",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1324.0,
+    "end_sec":1327.0,
+    "emotion":"neutral",
+    "text":"is your relationship with yourself.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1329.0,
+    "end_sec":1332.0,
+    "emotion":"neutral",
+    "text":"And I think the homework that I'd like you to do",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1332.0,
+    "end_sec":1334.0,
+    "emotion":"neutral",
+    "text":"between now and next time,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1334.0,
+    "end_sec":1337.0,
+    "emotion":"neutral",
+    "text":"and I think you're probably already doing this informally,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1337.0,
+    "end_sec":1339.0,
+    "emotion":"neutral",
+    "text":"but I think to have a bit more structure around it",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1339.0,
+    "end_sec":1341.0,
+    "emotion":"neutral",
+    "text":"would be helpful,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1341.0,
+    "end_sec":1343.0,
+    "emotion":"neutral",
+    "text":"would be to do, I don't know if you've ever done journaling",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1343.0,
+    "end_sec":1345.0,
+    "emotion":"neutral",
+    "text":"in the past, or like,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1345.0,
+    "end_sec":1349.0,
+    "emotion":"neutral",
+    "text":"but to take some time each evening to reflect on that day",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1349.0,
+    "end_sec":1354.0,
+    "emotion":"neutral",
+    "text":"and how you were in relationship to yourself that day.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1354.0,
+    "end_sec":1359.0,
+    "emotion":"neutral",
+    "text":"So an example might be that it's tonight,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1359.0,
+    "end_sec":1361.0,
+    "emotion":"neutral",
+    "text":"and you know, you're sat at home,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1361.0,
+    "end_sec":1363.0,
+    "emotion":"neutral",
+    "text":"and it doesn't have to be me if you could do it",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1363.0,
+    "end_sec":1365.0,
+    "emotion":"neutral",
+    "text":"in the morning of the following day,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1365.0,
+    "end_sec":1367.0,
+    "emotion":"neutral",
+    "text":"so it's a daily practice.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1367.0,
+    "end_sec":1369.0,
+    "emotion":"neutral",
+    "text":"So you're sat at home tonight,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1369.0,
+    "end_sec":1371.0,
+    "emotion":"neutral",
+    "text":"and you're reflecting back,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1371.0,
+    "end_sec":1373.0,
+    "emotion":"neutral",
+    "text":"and you think you sort of think of your journey home,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1373.0,
+    "end_sec":1375.0,
+    "emotion":"neutral",
+    "text":"and then that inner critic voice started saying to you",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1375.0,
+    "end_sec":1378.0,
+    "emotion":"sad",
+    "text":"all the things you shouldn't have said to me,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1378.0,
+    "end_sec":1380.0,
+    "emotion":"angry",
+    "text":"or all the things that you did wrong,",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1380.0,
+    "end_sec":1381.0,
+    "emotion":"neutral",
+    "text":"or all the light.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1381.0,
+    "end_sec":1385.0,
+    "emotion":"neutral",
+    "text":"So that would be an example of your relationship to yourself.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1385.0,
+    "end_sec":1389.0,
+    "emotion":"neutral",
+    "text":"Another example might be that you wake up tomorrow morning,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1389.0,
+    "end_sec":1392.0,
+    "emotion":"sad",
+    "text":"let's say, and you're feeling a bit sort of tender and delicate,",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1392.0,
+    "end_sec":1394.0,
+    "emotion":"neutral",
+    "text":"and you say to yourself,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1394.0,
+    "end_sec":1396.0,
+    "emotion":"angry",
+    "text":"just get over it and stop being pathetic for it.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1396.0,
+    "end_sec":1400.0,
+    "emotion":"neutral",
+    "text":"So I'm really interested in both the internal dialogue,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1400.0,
+    "end_sec":1403.0,
+    "emotion":"neutral",
+    "text":"like the way that your inner critic is speaking to you,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1403.0,
+    "end_sec":1405.0,
+    "emotion":"neutral",
+    "text":"but also how you're treating yourself.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1405.0,
+    "end_sec":1408.0,
+    "emotion":"neutral",
+    "text":"Like are you making space for your feelings",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1408.0,
+    "end_sec":1410.0,
+    "emotion":"neutral",
+    "text":"or are you shutting them down?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1410.0,
+    "end_sec":1413.0,
+    "emotion":"neutral",
+    "text":"Are you allowing yourself to be vulnerable around others",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1413.0,
+    "end_sec":1416.0,
+    "emotion":"neutral",
+    "text":"or telling yourself that that's not it?",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1416.0,
+    "end_sec":1419.0,
+    "emotion":"neutral",
+    "text":"Like just the way that you're being with yourself,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1419.0,
+    "end_sec":1423.0,
+    "emotion":"neutral",
+    "text":"just the takes from time each day to reflect a little bit on that,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1423.0,
+    "end_sec":1426.0,
+    "emotion":"neutral",
+    "text":"and that will then form a little bit of the foundation",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1426.0,
+    "end_sec":1429.0,
+    "emotion":"happy",
+    "text":"for where we kind of continue our journey together with this.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1429.0,
+    "end_sec":1430.0,
+    "emotion":"neutral",
+    "text":"Okay.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1430.0,
+    "end_sec":1431.0,
+    "emotion":"neutral",
+    "text":"How does that sound to you?",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1431.0,
+    "end_sec":1432.0,
+    "emotion":"neutral",
+    "text":"Yeah.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1432.0,
+    "end_sec":1434.0,
+    "emotion":"neutral",
+    "text":"And what questions do you have?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1438.0,
+    "end_sec":1440.0,
+    "emotion":"neutral",
+    "text":"Yeah, you can write it, you know, you can handwrite it",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1440.0,
+    "end_sec":1443.0,
+    "emotion":"neutral",
+    "text":"or you can write it in a computer or phone or whatever.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1443.0,
+    "end_sec":1444.0,
+    "emotion":"neutral",
+    "text":"Yeah.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1444.0,
+    "end_sec":1448.0,
+    "emotion":"neutral",
+    "text":"And you can either send me all of it or send me bits of it.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1448.0,
+    "end_sec":1451.0,
+    "emotion":"neutral",
+    "text":"What I'm particularly looking for and really two things.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1451.0,
+    "end_sec":1454.0,
+    "emotion":"neutral",
+    "text":"One, often just by putting a spotlight on these things,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1454.0,
+    "end_sec":1456.0,
+    "emotion":"neutral",
+    "text":"they've become more obvious to us.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1456.0,
+    "end_sec":1457.0,
+    "emotion":"neutral",
+    "text":"Yeah.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1457.0,
+    "end_sec":1459.0,
+    "emotion":"neutral",
+    "text":"But also I'm looking for some of the themes and some of the weight,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1459.0,
+    "end_sec":1463.0,
+    "emotion":"neutral",
+    "text":"some of the kind of patterns because often it goes from being a...",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1463.0,
+    "end_sec":1467.0,
+    "emotion":"sad",
+    "text":"I'm not being kind to myself to really seeing some of the examples of that,",
+    "confidence":"low"
+  },
+  {
+    "start_sec":1467.0,
+    "end_sec":1469.0,
+    "emotion":"neutral",
+    "text":"and that allows us to be a bit more practical and tangible",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1469.0,
+    "end_sec":1471.0,
+    "emotion":"neutral",
+    "text":"than in terms of working with it.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1481.0,
+    "end_sec":1482.0,
+    "emotion":"neutral",
+    "text":"Yeah.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1482.0,
+    "end_sec":1484.0,
+    "emotion":"neutral",
+    "text":"I want to say as well,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1484.0,
+    "end_sec":1490.0,
+    "emotion":"neutral",
+    "text":"the relationship we have with ourselves can change.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1490.0,
+    "end_sec":1496.0,
+    "emotion":"neutral",
+    "text":"It's a product of how you were related to and how you've learnt to relate to yourself.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1496.0,
+    "end_sec":1500.0,
+    "emotion":"neutral",
+    "text":"But the reason I know that can change is you've been very different with your kids",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1500.0,
+    "end_sec":1505.0,
+    "emotion":"neutral",
+    "text":"than how your parents were with you and also how you've been with yourself.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1505.0,
+    "end_sec":1508.0,
+    "emotion":"happy",
+    "text":"So I know you have a kind heart.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1508.0,
+    "end_sec":1513.0,
+    "emotion":"happy",
+    "text":"I know you have tenderness and sensitivity and love and generosity.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1513.0,
+    "end_sec":1515.0,
+    "emotion":"neutral",
+    "text":"Those things are there.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1515.0,
+    "end_sec":1517.0,
+    "emotion":"neutral",
+    "text":"We don't need to cultivate those qualities.",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1517.0,
+    "end_sec":1520.0,
+    "emotion":"neutral",
+    "text":"We need to change how you're using those qualities",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1520.0,
+    "end_sec":1523.0,
+    "emotion":"neutral",
+    "text":"and learn to use them towards yourself.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1532.0,
+    "end_sec":1534.0,
+    "emotion":"neutral",
+    "text":"We're getting to that.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1534.0,
+    "end_sec":1538.0,
+    "emotion":"neutral",
+    "text":"That voice has had quite a lot of power up until now.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1538.0,
+    "end_sec":1539.0,
+    "emotion":"neutral",
+    "text":"Oh yeah.",
+    "confidence":"low"
+  },
+  {
+    "start_sec":1539.0,
+    "end_sec":1541.0,
+    "emotion":"neutral",
+    "text":"But just because it's had power up until now,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1541.0,
+    "end_sec":1543.0,
+    "emotion":"neutral",
+    "text":"doesn't mean it's going to have power going forwards.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1543.0,
+    "end_sec":1546.0,
+    "emotion":"neutral",
+    "text":"Any question, any other questions you've got for me today?",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1549.0,
+    "end_sec":1551.0,
+    "emotion":"happy",
+    "text":"Great. Thanks, Katie.",
+    "confidence":"medium"
+  },
+  {
+    "start_sec":1551.0,
+    "end_sec":1553.0,
+    "emotion":"happy",
+    "text":"Thank you.",
+    "confidence":"80%"
+  },
+  {
+    "start_sec":1676.0,
+    "end_sec":1681.0,
+    "emotion":"neutral",
+    "text":"I hope you found this week's episodes of In Therapy Helpful.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1681.0,
+    "end_sec":1686.0,
+    "emotion":"neutral",
+    "text":"This theme that we're exploring with Katie around our relationship with ourselves",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1686.0,
+    "end_sec":1688.0,
+    "emotion":"neutral",
+    "text":"is so important.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1688.0,
+    "end_sec":1692.0,
+    "emotion":"neutral",
+    "text":"It's the relationship at the heart of all other relationships in our life.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1692.0,
+    "end_sec":1696.0,
+    "emotion":"neutral",
+    "text":"And it's often the relationship that we pay the least amount",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1696.0,
+    "end_sec":1698.0,
+    "emotion":"neutral",
+    "text":"of time and attention to.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1698.0,
+    "end_sec":1701.0,
+    "emotion":"neutral",
+    "text":"If you want to do the homework along with Katie,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1701.0,
+    "end_sec":1704.0,
+    "emotion":"neutral",
+    "text":"please do head over to my Instagram accounts.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1704.0,
+    "end_sec":1707.0,
+    "emotion":"neutral",
+    "text":"We've created a post specifically today,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1707.0,
+    "end_sec":1711.0,
+    "emotion":"neutral",
+    "text":"which summarizes the steps that you can go through to start journaling",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1711.0,
+    "end_sec":1715.0,
+    "emotion":"neutral",
+    "text":"and to start really using recording your inner experience",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1715.0,
+    "end_sec":1719.0,
+    "emotion":"neutral",
+    "text":"as a way of building more self awareness.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1719.0,
+    "end_sec":1723.0,
+    "emotion":"neutral",
+    "text":"Self awareness alone often isn't enough to change things.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1723.0,
+    "end_sec":1728.0,
+    "emotion":"neutral",
+    "text":"It sometimes can be, but it's a really important building block and first step.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1728.0,
+    "end_sec":1732.0,
+    "emotion":"neutral",
+    "text":"And if you haven't already, please do check out my brand new podcast",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1732.0,
+    "end_sec":1733.0,
+    "emotion":"neutral",
+    "text":"Talking Therapy.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1733.0,
+    "end_sec":1739.0,
+    "emotion":"neutral",
+    "text":"On Talking Therapy, I go deeper into some of the themes behind these episodes,",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1739.0,
+    "end_sec":1743.0,
+    "emotion":"neutral",
+    "text":"but also answer questions that you may have around some of the things",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1743.0,
+    "end_sec":1746.0,
+    "emotion":"neutral",
+    "text":"that I say in the episodes, but also some of the themes that come up",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1746.0,
+    "end_sec":1749.0,
+    "emotion":"neutral",
+    "text":"and some of the challenges the participants are facing.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1749.0,
+    "end_sec":1752.0,
+    "emotion":"neutral",
+    "text":"If you'd like to ask a question for Talking Therapy,",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1752.0,
+    "end_sec":1757.0,
+    "emotion":"neutral",
+    "text":"please post it below this video and either team will go through your questions",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1757.0,
+    "end_sec":1761.0,
+    "emotion":"neutral",
+    "text":"and it may one make it into the podcast.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1761.0,
+    "end_sec":1764.0,
+    "emotion":"neutral",
+    "text":"Next week on In Therapy, we're going to be catching up with Sally.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1764.0,
+    "end_sec":1767.0,
+    "emotion":"neutral",
+    "text":"If you remember Sally from season one, we're going to be finding out",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1767.0,
+    "end_sec":1773.0,
+    "emotion":"neutral",
+    "text":"how she's doing and helping her progress the next steps along on her journey.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1773.0,
+    "end_sec":1777.0,
+    "emotion":"neutral",
+    "text":"Here's a taste of what's coming up next week.",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1777.0,
+    "end_sec":1781.0,
+    "emotion":"neutral",
+    "text":"How have things been in the sort of family context of your step down?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1791.0,
+    "end_sec":1792.0,
+    "emotion":"neutral",
+    "text":"How does that feel?",
+    "confidence":"100%"
+  },
+  {
+    "start_sec":1802.0,
+    "end_sec":1806.0,
+    "emotion":"sad",
+    "text":"Or put differently, he is asked about you, but his pain is so great",
+    "confidence":"high"
+  },
+  {
+    "start_sec":1806.0,
+    "end_sec":1809.0,
+    "emotion":"sad",
+    "text":"that I don't know how else to deal with that.",
+    "confidence":"medium"
+  }
+]

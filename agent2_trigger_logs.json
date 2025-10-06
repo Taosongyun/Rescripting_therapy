@@ -1,0 +1,164 @@
+[
+  {
+    "timestamp": 180,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any of the known emotional triggers. The conversation is focused on the therapist's background and mission, not on any specific client behaviors or attitudes."
+  },
+  {
+    "timestamp": 300,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The dialogue does not contain any of the therapist's known emotional triggers. The therapist is setting a positive and open tone for the session."
+  },
+  {
+    "timestamp": 360,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The dialogue does not contain any of the therapist's known emotional triggers. The conversation is focused on understanding the client's expectations from the therapy."
+  },
+  {
+    "timestamp": 420,
+    "trigger_level": "Medium",
+    "matched_trigger": "Client insists on overthinking emotional pain instead of feeling it",
+    "message": "The dialogue indicates that the client is trying to rationalize their feelings to achieve calmness and safety, which aligns with the therapist's trigger of overthinking emotional pain."
+  },
+  {
+    "timestamp": 480,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The dialogue does not contain any specific patterns that match the therapist's known emotional triggers. The conversation is primarily about the client's anxiety, but does not involve self-loathing, overthinking emotional pain, resistance to journaling, hopelessness about therapy, or invalidation of emotional vulnerability."
+  },
+  {
+    "timestamp": 540,
+    "trigger_level": "Medium",
+    "matched_trigger": "Client insists on overthinking emotional pain instead of feeling it",
+    "message": "The dialogue indicates that the client is using rationalization as a coping mechanism to avoid dealing with their emotional pain, which could be a potential trigger for the therapist."
+  },
+  {
+    "timestamp": 600,
+    "trigger_level": "Low",
+    "matched_trigger": "Client insists on overthinking emotional pain instead of feeling it",
+    "message": "The therapist's dialogue indicates that the client may be overthinking emotional pain instead of feeling it, but this is not expressed in an intense or persistent manner."
+  },
+  {
+    "timestamp": 660,
+    "trigger_level": "Low",
+    "matched_trigger": "Client insists on overthinking emotional pain instead of feeling it",
+    "message": "The therapist's dialogue does contain a reference to the client overthinking emotional pain instead of feeling it, but it's discussed in a neutral and understanding manner, which is unlikely to be highly triggering."
+  },
+  {
+    "timestamp": 720,
+    "trigger_level": "Low",
+    "matched_trigger": "Client insists on overthinking emotional pain instead of feeling it",
+    "message": "The therapist's dialogue contains a brief mention of the client overthinking emotional pain, which could be a potential trigger. However, the overall tone and content of the conversation is neutral and focused on self-improvement, reducing the overall trigger level."
+  },
+  {
+    "timestamp": 780,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The dialogue does not contain any of the therapist's known emotional triggers."
+  },
+  {
+    "timestamp": 840,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any of the known emotional triggers. The question asked is neutral and does not involve any of the triggering topics."
+  },
+  {
+    "timestamp": 900,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The dialogue does not contain any specific patterns that match the therapist's known emotional triggers."
+  },
+  {
+    "timestamp": 960,
+    "trigger_level": "Medium",
+    "matched_trigger": "Client states belief that therapy or inner change is hopeless",
+    "message": "The client's expression of hopelessness and depression could potentially be a trigger for the therapist."
+  },
+  {
+    "timestamp": 1020,
+    "trigger_level": "Medium",
+    "matched_trigger": "Client states belief that therapy or inner change is hopeless",
+    "message": "The client's expression of hopelessness in dealing with their anxiety could potentially be a trigger for the therapist."
+  },
+  {
+    "timestamp": 1080,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any specific patterns that match their known emotional triggers. The conversation is focused on the client's feelings and experiences, not on the therapist's trigger points."
+  },
+  {
+    "timestamp": 1140,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any of the known emotional triggers. The therapist is asking questions and expressing curiosity about the client's self-perception, without any signs of the client expressing self-hatred, overthinking emotional pain, resisting journaling, stating therapy is hopeless, or invalidating emotional vulnerability."
+  },
+  {
+    "timestamp": 1200,
+    "trigger_level": "Medium",
+    "matched_trigger": "Client expresses self-hatred or loathing",
+    "message": "The client expressed self-hatred, which is a known trigger for the therapist. However, the overall tone of the conversation was neutral, which may mitigate the impact."
+  },
+  {
+    "timestamp": 1260,
+    "trigger_level": "Low",
+    "matched_trigger": "Client expresses self-hatred or loathing",
+    "message": "The client expressed self-hatred, but the therapist handled it in a constructive way, focusing on the client's positive attributes and efforts."
+  },
+  {
+    "timestamp": 1320,
+    "trigger_level": "Low",
+    "matched_trigger": "Client expresses self-hatred or loathing",
+    "message": "The dialogue contains a brief mention of the client's self-hatred, but the majority of the conversation is focused on positive aspects and potential growth."
+  },
+  {
+    "timestamp": 1380,
+    "trigger_level": "Low",
+    "matched_trigger": "Client resists journaling or daily reflection",
+    "message": "The therapist suggested journaling as a daily practice, which could potentially trigger them if the client resists this suggestion. However, the overall trigger level is low as the client's response is not known yet."
+  },
+  {
+    "timestamp": 1440,
+    "trigger_level": "Low",
+    "matched_trigger": "Client resists journaling or daily reflection",
+    "message": "The therapist suggested journaling as a daily practice, which could potentially trigger them if the client resists this suggestion. However, the client's response to this suggestion is not included in the dialogue."
+  },
+  {
+    "timestamp": 1500,
+    "trigger_level": "Low",
+    "matched_trigger": "Client resists journaling or daily reflection",
+    "message": "The therapist's dialogue does suggest the client may resist journaling or daily reflection, but it is not a strong or explicit resistance. Overall, the dialogue is mostly neutral and supportive, not likely to be emotionally triggering."
+  },
+  {
+    "timestamp": 1560,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any of the known triggers. The conversation is focused on self-reflection, understanding, and the potential for change."
+  },
+  {
+    "timestamp": 1620,
+    "trigger_level": "Low",
+    "matched_trigger": "Client expresses self-hatred or loathing",
+    "message": "The therapist's dialogue contains a brief mention of the client not being kind to themselves, which could be interpreted as self-loathing. However, the overall conversation is focused on positive change and self-improvement."
+  },
+  {
+    "timestamp": 1680,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any of the known emotional triggers. The conversation seems to be focused on positive reinforcement and future improvement."
+  },
+  {
+    "timestamp": 1740,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any of the known emotional triggers. The conversation is neutral and focused on self-awareness and journaling."
+  },
+  {
+    "timestamp": 1800,
+    "trigger_level": "Low",
+    "matched_trigger": "None",
+    "message": "The therapist's dialogue does not contain any content that matches their known emotional triggers."
+  }
+]

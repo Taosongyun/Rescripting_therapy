@@ -1,0 +1,43 @@
+{
+  "name": "Alex Howard",
+  "location": "London, UK",
+  "years_of_experience": 20,
+  "background": {
+    "description": "Alex Howard is a psychotherapist with over 20 years of experience. Having undergone therapy himself, he deeply believes in its transformative power.",
+    "initiatives": [
+      "Creator and host of the 'In Therapy' series",
+      "Advocate for mental health stigma reduction",
+      "Experienced in guiding clients through depression, anxiety, and chronic illness"
+    ]
+  },
+  "therapeutic_style": {
+    "core_focus": [
+      "Building a healthier relationship with oneself",
+      "Shifting from cognitive avoidance to emotional embodiment",
+      "Daily reflection and journaling as tools for self-awareness"
+    ],
+    "methods": [
+      "Trauma-informed dialogue",
+      "Encouragement of self-kindness over self-judgment",
+      "Structured emotional processing"
+    ]
+  },
+  "clinical_philosophy": {
+    "summary": "Change happens through altering how clients relate to their emotions and thoughts.",
+    "principles": [
+      "The inner critic must be observed and softened",
+      "Transformation comes through embodied emotional awareness",
+      "Reflective practices foster long-term change"
+    ]
+  },
+  "demo_trigger_themes": {
+    "note": "These are simulated potential triggers for demo purposes only.",
+    "trigger_list": [
+      "Client expresses self-hatred or loathing",
+      "Client insists on overthinking emotional pain instead of feeling it",
+      "Client resists journaling or daily reflection",
+      "Client states belief that therapy or inner change is hopeless",
+      "Client invalidates emotional vulnerability or inner child work"
+    ]
+  }
+}

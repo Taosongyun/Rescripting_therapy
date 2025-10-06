@@ -1,0 +1,68 @@
+[
+  {
+    "timestamp": 180,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.938
+  },
+  {
+    "timestamp": 360,
+    "emotion": "happy",
+    "valence": 1,
+    "confidence": 0.85
+  },
+  {
+    "timestamp": 540,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.835
+  },
+  {
+    "timestamp": 720,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.915
+  },
+  {
+    "timestamp": 900,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.92
+  },
+  {
+    "timestamp": 1080,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.927
+  },
+  {
+    "timestamp": 1260,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.9
+  },
+  {
+    "timestamp": 1440,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.931
+  },
+  {
+    "timestamp": 1620,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.912
+  },
+  {
+    "timestamp": 1800,
+    "emotion": "neutral",
+    "valence": 0,
+    "confidence": 0.993
+  },
+  {
+    "timestamp": 1980,
+    "emotion": "sad",
+    "valence": -1,
+    "confidence": 0.75
+  }
+]

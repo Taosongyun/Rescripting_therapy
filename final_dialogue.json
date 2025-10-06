@@ -1,0 +1,2804 @@
+[
+  {
+    "start_sec":0.0,
+    "end_sec":12.0,
+    "text":"My name is Alex Howard. For nearly 20 years, I've been a therapist here in London.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":12.0,
+    "end_sec":20.0,
+    "text":"I am deeply passionate about helping people make real, positive change in their lives.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":20.0,
+    "end_sec":26.0,
+    "text":"Having been through therapy myself at different stages of my own life, I know how transformative",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":26.0,
+    "end_sec":34.0,
+    "text":"it can be. That's why I started in therapy, a series that follows the stories of brave participants",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":34.0,
+    "end_sec":42.0,
+    "text":"as they go on therapeutic journeys with me. Join us as we go behind the scenes",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":42.0,
+    "end_sec":48.0,
+    "text":"as people grapple with issues like depression, anxiety and chronic illness",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":48.0,
+    "end_sec":55.0,
+    "text":"and join my mission to break the stigma around mental health and asking for help.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":56.0,
+    "end_sec":60.0,
+    "text":"This is in therapy with me, Alex Howard.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":60.0,
+    "end_sec":89.0,
+    "text":"So my name is Katie and I'm 50 years of age and I decided to embark upon this therapeutic journey.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":89.0,
+    "end_sec":96.0,
+    "text":"Because I'd reached a point in my life where I have overcome a lot of my demons.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":96.0,
+    "end_sec":101.0,
+    "text":"I've stripped away various layers of the so-called onion.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":101.0,
+    "end_sec":113.0,
+    "text":"I've revealed the sort of core problem which is my anxieties and my struggles, my reactions to things in life, my emotions",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":113.0,
+    "end_sec":118.0,
+    "text":"and I want to explore the root cause of some of that.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":120.0,
+    "end_sec":128.0,
+    "text":"At the end of 2019, I knew I felt this year was going to be huge, was going to be transformative in my life",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":128.0,
+    "end_sec":133.0,
+    "text":"and that's not with any knowledge whatsoever of what was going to happen in terms of the pandemic.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":137.0,
+    "end_sec":143.0,
+    "text":"So it all started in January when my dog died, my companion who I'd had, who was my best buddy",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":144.0,
+    "end_sec":149.0,
+    "text":"and then I had already decided at that point that I wanted to end my marriage.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":149.0,
+    "end_sec":153.0,
+    "text":"So I had put the wheels in motion on that.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":153.0,
+    "end_sec":158.0,
+    "text":"I knew obviously that I was going to be turning 50 and I knew that that was going to be a pivotal time in my life",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":158.0,
+    "end_sec":161.0,
+    "text":"and then two weeks after that we went into lockdown.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":161.0,
+    "end_sec":165.0,
+    "text":"And then during lockdown my son got into his boarding school.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":165.0,
+    "end_sec":170.0,
+    "text":"My older daughter was obviously going to go off to university and that was still the plan",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":170.0,
+    "end_sec":175.0,
+    "text":"but then my second daughter decided not to take a gap year that she would go this year as well.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":175.0,
+    "end_sec":179.0,
+    "text":"And then my other son got selected for an educational programme that was going to take him away from school",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":179.0,
+    "end_sec":186.0,
+    "text":"so it ended up in September and then my husband left and all four kids left as well.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":188.0,
+    "end_sec":193.0,
+    "text":"I think I've never really found my purpose",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":193.0,
+    "end_sec":198.0,
+    "text":"and I think the nearest I've ever come to finding a purpose is being a mum.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":199.0,
+    "end_sec":202.0,
+    "text":"And I've loved that. I've loved being a mum.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":205.0,
+    "end_sec":211.0,
+    "text":"I think because I've tried so hard for so many years to try and just find whatever it is I'm looking for",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":211.0,
+    "end_sec":218.0,
+    "text":"and I don't even know what I'm looking for is I'm tired, I'm exhausted and I think my hope",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":218.0,
+    "end_sec":223.0,
+    "text":"and my belief that this will do any good is weak.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":223.0,
+    "end_sec":226.0,
+    "text":"I've got some hope. I couldn't do this if I didn't have any hope.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":226.0,
+    "end_sec":232.0,
+    "text":"But I don't necessarily believe that it will work and if it does it'll just be temporary",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":232.0,
+    "end_sec":241.0,
+    "text":"and I'll be back in the same situation again misunderstood and not really fitting into this world.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":254.0,
+    "end_sec":265.0,
+    "text":"Well Casey, welcome. I'm really happy that you're here.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":265.0,
+    "end_sec":269.0,
+    "text":"I've heard a few little bits and pieces from Oliver and Rachel",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":269.0,
+    "end_sec":274.0,
+    "text":"but I think a great starting point is I'd love to hear from you while you're here,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":274.0,
+    "end_sec":278.0,
+    "text":"what you hope to get from the time that we have together.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":278.0,
+    "end_sec":291.0,
+    "text":"Yes, so I have, I suppose, lived with anxiety and depression all my life.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":291.0,
+    "end_sec":303.0,
+    "text":"But various times in my life it has significantly affected me and debilitated me actually at times",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":303.0,
+    "end_sec":308.0,
+    "text":"starting from my teens when it sort of first manifests itself.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":308.0,
+    "end_sec":320.0,
+    "text":"And then various points but university it really, that's where I really reached a very low point.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":320.0,
+    "end_sec":326.0,
+    "text":"And then having had my first baby it was triggered again.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":326.0,
+    "end_sec":331.0,
+    "text":"And then various points in my life which have been traumatic or stressful.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":331.0,
+    "end_sec":336.0,
+    "text":"I think because I'm a child while I was born in the 70s and I think during the 80s",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":336.0,
+    "end_sec":344.0,
+    "text":"when it's all sort of started to come up there wasn't really a focus on mental health wasn't there.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":344.0,
+    "end_sec":349.0,
+    "text":"It was something that was viewed as, I mean the stigma that we talk about now,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":349.0,
+    "end_sec":354.0,
+    "text":"you know I wanted to shout and scream from the rooftops and everybody else wanted to brush it under the carpet.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":354.0,
+    "end_sec":360.0,
+    "text":"That was how it, how it was. So my first visit to a psychiatrist was our next door neighbor.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":360.0,
+    "end_sec":363.0,
+    "text":"And it never went on my records or.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":363.0,
+    "end_sec":365.0,
+    "text":"And it was a psychiatrist another.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":365.0,
+    "end_sec":368.0,
+    "text":"A child psychiatrist, yeah he was our next door neighbor.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":368.0,
+    "end_sec":372.0,
+    "text":"And that was to deal with, I had terrible health anxiety.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":372.0,
+    "end_sec":377.0,
+    "text":"And I thought I was dying all the time and it was crippling because it was like living with a death sentence.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":377.0,
+    "end_sec":381.0,
+    "text":"I've always been the kind of person who wants to fully understand things.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":381.0,
+    "end_sec":387.0,
+    "text":"And I think growing up I'd said to my father on many, many, many occasions.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":387.0,
+    "end_sec":393.0,
+    "text":"But you know what if I've got leukemia and he'd say there's a 99.9% chance that you haven't.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":393.0,
+    "end_sec":398.0,
+    "text":"And I would automatically think well what about the 0.1% that I have?",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":398.0,
+    "end_sec":402.0,
+    "text":"And how do you know and how can you tell?",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":402.0,
+    "end_sec":409.0,
+    "text":"So it sounds like you had a big strategy of trying to think your way to a feeling of calmness.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":409.0,
+    "end_sec":412.0,
+    "text":"We're trying to think your way to a feeling of safety.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":412.0,
+    "end_sec":417.0,
+    "text":"Like if I can rationalize it enough in my mind then I'll feel safe.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":417.0,
+    "end_sec":419.0,
+    "text":"And I never could.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":419.0,
+    "end_sec":421.0,
+    "text":"But also I'm interested at this point.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":421.0,
+    "end_sec":425.0,
+    "text":"It sounds like the primary issue was anxiety.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":425.0,
+    "end_sec":427.0,
+    "text":"You mentioned anxiety and depression.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":427.0,
+    "end_sec":428.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":428.0,
+    "end_sec":432.0,
+    "text":"Where was the depression or a result of the severity of the anxiety?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":432.0,
+    "end_sec":435.0,
+    "text":"But that point it wasn't really depression at all.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":435.0,
+    "end_sec":436.0,
+    "text":"That's come later.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":436.0,
+    "end_sec":437.0,
+    "text":"Right.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":437.0,
+    "end_sec":440.0,
+    "text":"It was more anxiety.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":440.0,
+    "end_sec":451.0,
+    "text":"You know I can remember from when I was seven or eight feeling that that dread and that that anxiety and my first sort of coping mechanism.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":451.0,
+    "end_sec":458.0,
+    "text":"As I now understand it to be attention seeking, you know, to try and get my first cry for help was to be naughty at school.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":458.0,
+    "end_sec":459.0,
+    "text":"Right.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":459.0,
+    "end_sec":460.0,
+    "text":"And I was really naughty.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":460.0,
+    "end_sec":461.0,
+    "text":"In what way?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":461.0,
+    "end_sec":465.0,
+    "text":"That I would.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":465.0,
+    "end_sec":468.0,
+    "text":"Well, it was always, humor has always been very important in my life.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":468.0,
+    "end_sec":470.0,
+    "text":"And I was always a clown.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":470.0,
+    "end_sec":473.0,
+    "text":"You know, I just would, I'd.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":473.0,
+    "end_sec":475.0,
+    "text":"I was always very vocal.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":475.0,
+    "end_sec":482.0,
+    "text":"I always had, again, this is another thing that's a theme that's run through my life is I've always had a very very strong sense of injustice.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":482.0,
+    "end_sec":486.0,
+    "text":"And obviously a classroom is, you know, a breeding ground for injustice.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":486.0,
+    "end_sec":487.0,
+    "text":"Yeah, sure.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":487.0,
+    "end_sec":489.0,
+    "text":"And so I would call it out.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":489.0,
+    "end_sec":492.0,
+    "text":"And I couldn't understand why.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":492.0,
+    "end_sec":501.0,
+    "text":"As well as, you know, the other things like, you know, falling off my chair and pretending to break my arm and stupid things, you know.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":501.0,
+    "end_sec":506.0,
+    "text":"But I think it started a bad behavior started when I didn't feel heard.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":506.0,
+    "end_sec":514.0,
+    "text":"Yeah, it sounds like you wanted to be heard and seen like there was something around your emotional needs as a child.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":514.0,
+    "end_sec":516.0,
+    "text":"Not being seen, not being heard.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":516.0,
+    "end_sec":522.0,
+    "text":"And ultimately the consequence of that, it sounds like you didn't feel emotionally held and emotionally safe.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":522.0,
+    "end_sec":527.0,
+    "text":"And so the way that you dealt with that was by going to your mind to escape your feelings.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":527.0,
+    "end_sec":528.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":528.0,
+    "end_sec":533.0,
+    "text":"So it was like, I have all these things that are happening in my body, my emotions, my feelings.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":533.0,
+    "end_sec":535.0,
+    "text":"They don't feel safe.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":535.0,
+    "end_sec":536.0,
+    "text":"They don't feel held.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":536.0,
+    "end_sec":537.0,
+    "text":"So I've got to go up here.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":537.0,
+    "end_sec":541.0,
+    "text":"And so you increasingly learn a strategy of disconnecting emotionally.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":541.0,
+    "end_sec":553.0,
+    "text":"The problem is that's a perfect recipe for anxiety because the part of the resolution to anxiety is coming into the body and feeling the safety that's there inside of ourselves.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":553.0,
+    "end_sec":557.0,
+    "text":"But when we try to think our way there, we get further and further away from it.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":557.0,
+    "end_sec":562.0,
+    "text":"And we get more anxious than we try and think and it becomes a sort of self perpetuating cycle.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":562.0,
+    "end_sec":565.0,
+    "text":"Yeah. And that's exactly what happened.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":565.0,
+    "end_sec":570.0,
+    "text":"So understanding things that happened as a child is important to us to a point.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":570.0,
+    "end_sec":573.0,
+    "text":"But it won't actually, it's not going to change anything.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":573.0,
+    "end_sec":582.0,
+    "text":"What's going to change things is changing how you relate to yourself in terms of your emotions and your thoughts and your life, how you relate to yourself now.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":582.0,
+    "end_sec":584.0,
+    "text":"That's the piece that really is what matters to us.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":584.0,
+    "end_sec":585.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":585.0,
+    "end_sec":586.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":586.0,
+    "end_sec":596.0,
+    "text":"Talk to me a bit more about just how sort of life sort of evolved them from your 20s into 30s and just sort of the key sort of beats and moments, particularly in terms of your mental health.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":596.0,
+    "end_sec":600.0,
+    "text":"From the age of 18, really, I kind of began to lead a double life.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":600.0,
+    "end_sec":606.0,
+    "text":"So it was this trying to deal with this anxiety and this mental health problem on my own, essentially.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":606.0,
+    "end_sec":611.0,
+    "text":"And then pursuing what was expected of me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":611.0,
+    "end_sec":615.0,
+    "text":"What were you doing in terms of sort of vocation and that sort of thing?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":615.0,
+    "end_sec":624.0,
+    "text":"Yeah, so it was, well, when I decided that I didn't want, I begged my parents to send me to Rada because I wanted to be on the stage and they wouldn't because that wasn't academic enough.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":624.0,
+    "end_sec":637.0,
+    "text":"So they, they, so I think at some point I decided I was very good at English and I decided I would do journalism.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":637.0,
+    "end_sec":644.0,
+    "text":"And I think that as well was linked to this whole, you know, people will recognize me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":644.0,
+    "end_sec":646.0,
+    "text":"It'll give me a voice.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":646.0,
+    "end_sec":647.0,
+    "text":"People will recognize me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":647.0,
+    "end_sec":649.0,
+    "text":"I wanted to be a famous foreign correspondent.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":649.0,
+    "end_sec":651.0,
+    "text":"Fame was a big, big thing for me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":651.0,
+    "end_sec":652.0,
+    "text":"Right.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":652.0,
+    "end_sec":653.0,
+    "text":"I wanted fame.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":653.0,
+    "end_sec":655.0,
+    "text":"Because your value as a human being was tied to your achievements.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":655.0,
+    "end_sec":656.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":656.0,
+    "end_sec":664.0,
+    "text":"And I, and I wanted people to know, I wanted to, it felt like it would, if I was recognized and I'd have achieved something, you know.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":664.0,
+    "end_sec":666.0,
+    "text":"It wasn't enough to be a journalist.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":666.0,
+    "end_sec":667.0,
+    "text":"I had to be the best journalist.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":667.0,
+    "end_sec":669.0,
+    "text":"I had to be work for the best company.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":669.0,
+    "end_sec":675.0,
+    "text":"I had to work, you know, so I'd set up a load of this and this is a strange event in my life.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":675.0,
+    "end_sec":684.0,
+    "text":"Because I'd set up a load of work experience with the times and the guardian and the BBC and the Lester Mercury,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":684.0,
+    "end_sec":687.0,
+    "text":"which is where my parents were living at the time in Lester.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":687.0,
+    "end_sec":692.0,
+    "text":"And I did a week there and at the end of the week they offered me a full-time job.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":692.0,
+    "end_sec":695.0,
+    "text":"And I accepted it.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":695.0,
+    "end_sec":703.0,
+    "text":"And I've often thought that was a really strange thing for me to do because I had all this other work experience set up.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":703.0,
+    "end_sec":705.0,
+    "text":"But, you know, at these great places.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":705.0,
+    "end_sec":706.0,
+    "text":"Yeah, great institutions.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":706.0,
+    "end_sec":711.0,
+    "text":"Yeah, and I don't know why I accepted that job to this day.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":711.0,
+    "end_sec":716.0,
+    "text":"But it's where I met my husband and ended up, you know, that...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":716.0,
+    "end_sec":718.0,
+    "text":"My father's an interesting twist in terms, isn't it?",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":718.0,
+    "end_sec":719.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":719.0,
+    "end_sec":725.0,
+    "text":"And I, anyway, I was there for three years and I did, I did very well though.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":725.0,
+    "end_sec":727.0,
+    "text":"I got promoted quite quickly.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":727.0,
+    "end_sec":732.0,
+    "text":"I won a couple of awards and I did, and then within three years I was at the BBC.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":732.0,
+    "end_sec":735.0,
+    "text":"But I wanted...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":735.0,
+    "end_sec":738.0,
+    "text":"And that was what drove me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":738.0,
+    "end_sec":741.0,
+    "text":"Because I knew that I was flawed.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":741.0,
+    "end_sec":742.0,
+    "text":"So flawed.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":742.0,
+    "end_sec":744.0,
+    "text":"And I didn't want anybody to know about it.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":744.0,
+    "end_sec":745.0,
+    "text":"So I was...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":745.0,
+    "end_sec":752.0,
+    "text":"I basically drank and worked my way through my 20s to try and just not deal with this entire thing.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":752.0,
+    "end_sec":755.0,
+    "text":"And then I had a baby very quickly after that.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":755.0,
+    "end_sec":757.0,
+    "text":"I found out I was pregnant.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":757.0,
+    "end_sec":760.0,
+    "text":"And I got the job at the BBC in the same week.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":760.0,
+    "end_sec":761.0,
+    "text":"Wow.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":761.0,
+    "end_sec":764.0,
+    "text":"My husband said, no way, we can go to London now.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":764.0,
+    "end_sec":767.0,
+    "text":"And I said, watch me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":767.0,
+    "end_sec":769.0,
+    "text":"Again, you know, I just was that.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":769.0,
+    "end_sec":771.0,
+    "text":"And so I went, he wouldn't come.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":771.0,
+    "end_sec":774.0,
+    "text":"We'd be married for three months.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":774.0,
+    "end_sec":776.0,
+    "text":"And he never in a million years thought I'd just go.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":776.0,
+    "end_sec":777.0,
+    "text":"And I didn't.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":777.0,
+    "end_sec":778.0,
+    "text":"And you were pregnant as well.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":778.0,
+    "end_sec":779.0,
+    "text":"I was pregnant.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":779.0,
+    "end_sec":783.0,
+    "text":"And I came down and I rented myself a little flat and I'd go back at weekends.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":783.0,
+    "end_sec":786.0,
+    "text":"And that's where our problems really began, I think.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":786.0,
+    "end_sec":788.0,
+    "text":"And then what happened when the baby came?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":788.0,
+    "end_sec":795.0,
+    "text":"So in those days you only got three months of work when you had a baby.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":795.0,
+    "end_sec":797.0,
+    "text":"And I didn't want to have more than that anyway.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":797.0,
+    "end_sec":801.0,
+    "text":"I was so driven with my career.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":801.0,
+    "end_sec":803.0,
+    "text":"But I ended up having a lot more than that off because of my...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":803.0,
+    "end_sec":808.0,
+    "text":"I ended up crashing again because my anxiety just came back with vengeance.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":808.0,
+    "end_sec":812.0,
+    "text":"And then my parents then offered to pay for me to have some more...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":812.0,
+    "end_sec":815.0,
+    "text":"Another thing of CBT and I went to see somebody privately.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":815.0,
+    "end_sec":820.0,
+    "text":"And that's where I really got picked up some tools where we went through",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":820.0,
+    "end_sec":825.0,
+    "text":"the sort of breaking the cycle and getting out of that",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":825.0,
+    "end_sec":830.0,
+    "text":"and what if the worst happens and facing that and if it does how would you deal with it.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":830.0,
+    "end_sec":834.0,
+    "text":"And I remember then and I had notes which I referred back to.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":834.0,
+    "end_sec":836.0,
+    "text":"But the anxiety wasn't about me at that point.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":836.0,
+    "end_sec":838.0,
+    "text":"It was about my daughter.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":838.0,
+    "end_sec":841.0,
+    "text":"That was interesting because it completely shifted.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":841.0,
+    "end_sec":847.0,
+    "text":"So I remember she fell on her back of her head on her shelf.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":847.0,
+    "end_sec":852.0,
+    "text":"I was convinced she had a brain hemorrhage and she had a little spot",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":852.0,
+    "end_sec":857.0,
+    "text":"and it was a meningitis and a tiny calf and she had pooping cough.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":857.0,
+    "end_sec":862.0,
+    "text":"And so just to complete the narrative to now.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":862.0,
+    "end_sec":868.0,
+    "text":"So the anxiety became more fixated towards your daughter.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":868.0,
+    "end_sec":873.0,
+    "text":"It was still sort of impacting but not as...",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":873.0,
+    "end_sec":877.0,
+    "text":"But you have more tools, let's say, just sort of catch me up to sort of...",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":877.0,
+    "end_sec":880.0,
+    "text":"And then I had four babies in very quick succession.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":880.0,
+    "end_sec":882.0,
+    "text":"So I had four in five years.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":882.0,
+    "end_sec":883.0,
+    "text":"Wow.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":883.0,
+    "end_sec":885.0,
+    "text":"That's something.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":885.0,
+    "end_sec":888.0,
+    "text":"I've paid the price, I can tell you.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":888.0,
+    "end_sec":894.0,
+    "text":"But one of the reasons I did that which is quite difficult to say as well is",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":894.0,
+    "end_sec":897.0,
+    "text":"because I felt so amazing when I was pregnant.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":897.0,
+    "end_sec":902.0,
+    "text":"I just felt this sort of piece and a serenity and a happiness",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":902.0,
+    "end_sec":904.0,
+    "text":"that I'd never experienced before.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":904.0,
+    "end_sec":907.0,
+    "text":"I had wonderful pregnancies.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":907.0,
+    "end_sec":910.0,
+    "text":"I think, and that's why I've always wondered in my life whether it's hormonal,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":910.0,
+    "end_sec":912.0,
+    "text":"you know, this whole thing that goes on with me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":912.0,
+    "end_sec":916.0,
+    "text":"Because I just, the pregnancies was just amazing.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":916.0,
+    "end_sec":919.0,
+    "text":"And I loved having little babies around me",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":919.0,
+    "end_sec":924.0,
+    "text":"and I loved being needed and being, you know, real sense of purpose.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":924.0,
+    "end_sec":926.0,
+    "text":"And that's what I lost.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":926.0,
+    "end_sec":933.0,
+    "text":"So it sounds to me like the depression has been a consequence of the hopelessness",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":933.0,
+    "end_sec":936.0,
+    "text":"of not knowing what else to do to deal with the anxiety.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":936.0,
+    "end_sec":940.0,
+    "text":"So as opposed to being its own unique issue in of itself,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":940.0,
+    "end_sec":945.0,
+    "text":"it sounds like it's more been a consequence of what's gone on with the anxiety.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":945.0,
+    "end_sec":947.0,
+    "text":"I'm a very depressed now.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":947.0,
+    "end_sec":950.0,
+    "text":"You know, I'm very, very depressed at the moment.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":950.0,
+    "end_sec":952.0,
+    "text":"And it's because I've just loathed myself.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":952.0,
+    "end_sec":955.0,
+    "text":"I look back and think, what a life, you know, what a life,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":955.0,
+    "end_sec":959.0,
+    "text":"what a disaster, what a failure, what a...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":959.0,
+    "end_sec":965.0,
+    "text":"I've lost everything, you know, that's what I feel like at the moment.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":965.0,
+    "end_sec":969.0,
+    "text":"People's view of me is very different from my view of me",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":969.0,
+    "end_sec":974.0,
+    "text":"and people's idea of me from how I present to the world",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":974.0,
+    "end_sec":976.0,
+    "text":"is very different to how I feel inside.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":976.0,
+    "end_sec":979.0,
+    "text":"Although I've had moments of happiness in my life",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":979.0,
+    "end_sec":981.0,
+    "text":"like when my kids were born.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":981.0,
+    "end_sec":984.0,
+    "text":"And on the day I got married, for example, you know,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":984.0,
+    "end_sec":989.0,
+    "text":"those moments, those glimpses of happiness.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":989.0,
+    "end_sec":992.0,
+    "text":"I have fundamentally haven't had peace of mind or happiness",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":992.0,
+    "end_sec":996.0,
+    "text":"as an ongoing consistent state of mind ever.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":996.0,
+    "end_sec":1000.0,
+    "text":"And I've always, you know, my whole life has been underpinned,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1000.0,
+    "end_sec":1006.0,
+    "text":"I suppose, by this anxiety and this fear and this sadness.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1006.0,
+    "end_sec":1010.0,
+    "text":"I suppose I always wanted to give to my kids or I never had for myself.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1010.0,
+    "end_sec":1014.0,
+    "text":"I always wanted them to feel that they were unconditionally loved,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1014.0,
+    "end_sec":1018.0,
+    "text":"that they were safe and secure.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1018.0,
+    "end_sec":1021.0,
+    "text":"And I would protect them, come what may.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1021.0,
+    "end_sec":1026.0,
+    "text":"And I think they did feel that, I think they do feel that.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1026.0,
+    "end_sec":1030.0,
+    "text":"But sometimes I've gone over the top and, you know,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1030.0,
+    "end_sec":1035.0,
+    "text":"I've thought battles that maybe weren't battles to be fought.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1035.0,
+    "end_sec":1040.0,
+    "text":"And a lot of that was probably on behalf of the sort of hurt little girl",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1040.0,
+    "end_sec":1046.0,
+    "text":"that's inside of me that never sort of had that support as a child.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1046.0,
+    "end_sec":1049.0,
+    "text":"I think having stripped away all the layers of those onions,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1049.0,
+    "end_sec":1054.0,
+    "text":"I realised that I'm just frightened.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1054.0,
+    "end_sec":1062.0,
+    "text":"I'm really interested in what your relationship with yourself is like.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1062.0,
+    "end_sec":1066.0,
+    "text":"And this sort of ongoing feeling through your life,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1066.0,
+    "end_sec":1071.0,
+    "text":"of not feeling seen and not feeling heard, not feeling held by other people.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1071.0,
+    "end_sec":1074.0,
+    "text":"And often when there's a significant wound about that,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1074.0,
+    "end_sec":1076.0,
+    "text":"it also manifests in how we are with ourselves.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1076.0,
+    "end_sec":1079.0,
+    "text":"You've also spoken about that sort of inner critic,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1079.0,
+    "end_sec":1081.0,
+    "text":"sort of judgmental voice towards you.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1081.0,
+    "end_sec":1084.0,
+    "text":"So I'm just, I'd be interested to sort of hear a bit more like,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1084.0,
+    "end_sec":1089.0,
+    "text":"at this point with you're at this sort of big transformational point in your life,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1089.0,
+    "end_sec":1094.0,
+    "text":"where things that have sort of given you a sense of familiarity and a sense of purpose",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1094.0,
+    "end_sec":1099.0,
+    "text":"and a sense of kind of belonging in a sense of being changing.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1099.0,
+    "end_sec":1104.0,
+    "text":"And yeah, I'm just sort of curious as you reflect on it now,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1104.0,
+    "end_sec":1106.0,
+    "text":"like what comes up in terms of,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1106.0,
+    "end_sec":1109.0,
+    "text":"do you feel that you're being kind towards yourself?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1109.0,
+    "end_sec":1112.0,
+    "text":"Do you feel you're being cruel towards yourself?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1112.0,
+    "end_sec":1113.0,
+    "text":"Like what?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1113.0,
+    "end_sec":1115.0,
+    "text":"I just, I hate myself.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1119.0,
+    "end_sec":1124.0,
+    "text":"I just, I hate too, I am.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1124.0,
+    "end_sec":1130.0,
+    "text":"How does that manifest in your life?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1130.0,
+    "end_sec":1132.0,
+    "text":"Like what's the,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1132.0,
+    "end_sec":1137.0,
+    "text":"like if I was to be living in your mind and your heart and your body,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1137.0,
+    "end_sec":1139.0,
+    "text":"how would I experience that?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1144.0,
+    "end_sec":1148.0,
+    "text":"I, um, I don't know.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1148.0,
+    "end_sec":1151.0,
+    "text":"I don't really take care of myself.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1151.0,
+    "end_sec":1154.0,
+    "text":"I think this is where I'm really struggling at the moment,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1154.0,
+    "end_sec":1157.0,
+    "text":"because I've just spent 20 years taking care of kids.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1157.0,
+    "end_sec":1160.0,
+    "text":"Who does she love?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1169.0,
+    "end_sec":1172.0,
+    "text":"I don't think I really know who I am.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1172.0,
+    "end_sec":1177.0,
+    "text":"That's a really interesting, um, point though,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1177.0,
+    "end_sec":1181.0,
+    "text":"because you hate yourself, but you don't know who you are.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1181.0,
+    "end_sec":1183.0,
+    "text":"So how do you know who to hate?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1183.0,
+    "end_sec":1187.0,
+    "text":"I hate the fact that my life has just been dogged.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1187.0,
+    "end_sec":1189.0,
+    "text":"I've sat for the last few weeks,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1189.0,
+    "end_sec":1192.0,
+    "text":"because I've been very on my own for the last few weeks,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1192.0,
+    "end_sec":1195.0,
+    "text":"and I've sat just thinking,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1195.0,
+    "end_sec":1202.0,
+    "text":"I don't think I can do another 20, 30 years.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1202.0,
+    "end_sec":1212.0,
+    "text":"I've worked so hard to try and, um, deal with this,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1212.0,
+    "end_sec":1215.0,
+    "text":"like in a certain noise.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1215.0,
+    "end_sec":1220.0,
+    "text":"The impression I get is that you've really mastered,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1220.0,
+    "end_sec":1223.0,
+    "text":"and I'm sure no one's perfect as a mother,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1223.0,
+    "end_sec":1226.0,
+    "text":"but you've really invested your heart and your energy",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1226.0,
+    "end_sec":1228.0,
+    "text":"in being there for your kids,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1228.0,
+    "end_sec":1230.0,
+    "text":"and being loving and being attentive,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1230.0,
+    "end_sec":1233.0,
+    "text":"and it doesn't mean you've always got it right,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1233.0,
+    "end_sec":1236.0,
+    "text":"but your intention has been to get it right.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1236.0,
+    "end_sec":1238.0,
+    "text":"Totally, 150%.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1238.0,
+    "end_sec":1241.0,
+    "text":"So doing a great job as a parent doesn't mean",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1241.0,
+    "end_sec":1243.0,
+    "text":"your children don't struggle.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1243.0,
+    "end_sec":1246.0,
+    "text":"The question is do your children know that they're loved?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1246.0,
+    "end_sec":1248.0,
+    "text":"They definitely know that.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1248.0,
+    "end_sec":1251.0,
+    "text":"That's all one can do, ultimately I think, as a parent.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1251.0,
+    "end_sec":1253.0,
+    "text":"One can do their best in other ways,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1253.0,
+    "end_sec":1255.0,
+    "text":"but that's the, as you say,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1255.0,
+    "end_sec":1256.0,
+    "text":"that's the key to the kingdom,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1256.0,
+    "end_sec":1259.0,
+    "text":"like that's the heart of it.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1259.0,
+    "end_sec":1261.0,
+    "text":"I think what needs to happen",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1261.0,
+    "end_sec":1263.0,
+    "text":"at this next chapter of your life",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1263.0,
+    "end_sec":1266.0,
+    "text":"is you mastering how to be",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1266.0,
+    "end_sec":1272.0,
+    "text":"that loving, attentive, kind figure for yourself.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1272.0,
+    "end_sec":1276.0,
+    "text":"Well, that's what I've been trying to do, and I just can't.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1276.0,
+    "end_sec":1280.0,
+    "text":"It has to be important enough,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1280.0,
+    "end_sec":1282.0,
+    "text":"that it has to be the focus",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1282.0,
+    "end_sec":1285.0,
+    "text":"that if you think of how challenging it would have been",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1285.0,
+    "end_sec":1287.0,
+    "text":"times as a mother,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1287.0,
+    "end_sec":1289.0,
+    "text":"has been at times as a mother,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1289.0,
+    "end_sec":1292.0,
+    "text":"it sounds like you've begun to realize",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1292.0,
+    "end_sec":1294.0,
+    "text":"that's what you need at this chapter,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1294.0,
+    "end_sec":1299.0,
+    "text":"and there's a growing motivation and wish to do that,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1299.0,
+    "end_sec":1301.0,
+    "text":"and you're sat here saying,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1301.0,
+    "end_sec":1304.0,
+    "text":"I think, help, I don't quite know how to do it.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1304.0,
+    "end_sec":1306.0,
+    "text":"But I think what's important,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1306.0,
+    "end_sec":1309.0,
+    "text":"like for our sort of the beginning of our journey together,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1309.0,
+    "end_sec":1313.0,
+    "text":"is figuring out, it's like having a map",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1313.0,
+    "end_sec":1316.0,
+    "text":"of like a hundred different paths we can go down,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1316.0,
+    "end_sec":1318.0,
+    "text":"and I think what's important at this point",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1318.0,
+    "end_sec":1321.0,
+    "text":"is we're clear what's the journey that we're going on,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1321.0,
+    "end_sec":1324.0,
+    "text":"and it feels to me that the core of this journey",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1324.0,
+    "end_sec":1327.0,
+    "text":"is your relationship with yourself.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1327.0,
+    "end_sec":1329.0,
+    "text":"Yes, I know that, it is.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1329.0,
+    "end_sec":1332.0,
+    "text":"And I think the homework that I'd like you to do",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1332.0,
+    "end_sec":1334.0,
+    "text":"between now and next time,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1334.0,
+    "end_sec":1337.0,
+    "text":"and I think you're probably already doing this informally,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1337.0,
+    "end_sec":1339.0,
+    "text":"but I think to have a bit more structure around it",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1339.0,
+    "end_sec":1341.0,
+    "text":"would be helpful,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1341.0,
+    "end_sec":1343.0,
+    "text":"would be to do, I don't know if you've ever done journaling",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1343.0,
+    "end_sec":1345.0,
+    "text":"in the past, or like,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1345.0,
+    "end_sec":1349.0,
+    "text":"but to take some time each evening to reflect on that day",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1349.0,
+    "end_sec":1354.0,
+    "text":"and how you were in relationship to yourself that day.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1354.0,
+    "end_sec":1359.0,
+    "text":"So an example might be that it's tonight,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1359.0,
+    "end_sec":1361.0,
+    "text":"and you know, you're sat at home,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1361.0,
+    "end_sec":1363.0,
+    "text":"and it doesn't have to be me if you could do it",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1363.0,
+    "end_sec":1365.0,
+    "text":"in the morning of the following day,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1365.0,
+    "end_sec":1367.0,
+    "text":"so it's a daily practice.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1367.0,
+    "end_sec":1369.0,
+    "text":"So you're sat at home tonight,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1369.0,
+    "end_sec":1371.0,
+    "text":"and you're reflecting back,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1371.0,
+    "end_sec":1373.0,
+    "text":"and you think you sort of think of your journey home,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1373.0,
+    "end_sec":1375.0,
+    "text":"and then that inner critic voice started saying to you",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1375.0,
+    "end_sec":1378.0,
+    "text":"all the things you shouldn't have said to me,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1378.0,
+    "end_sec":1380.0,
+    "text":"or all the things that you did wrong,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1380.0,
+    "end_sec":1381.0,
+    "text":"or all the light.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1381.0,
+    "end_sec":1385.0,
+    "text":"So that would be an example of your relationship to yourself.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1385.0,
+    "end_sec":1389.0,
+    "text":"Another example might be that you wake up tomorrow morning,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1389.0,
+    "end_sec":1392.0,
+    "text":"let's say, and you're feeling a bit sort of tender and delicate,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1392.0,
+    "end_sec":1394.0,
+    "text":"and you say to yourself,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1394.0,
+    "end_sec":1396.0,
+    "text":"just get over it and stop being pathetic for it.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1396.0,
+    "end_sec":1400.0,
+    "text":"So I'm really interested in both the internal dialogue,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1400.0,
+    "end_sec":1403.0,
+    "text":"like the way that your inner critic is speaking to you,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1403.0,
+    "end_sec":1405.0,
+    "text":"but also how you're treating yourself.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1405.0,
+    "end_sec":1408.0,
+    "text":"Like are you making space for your feelings",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1408.0,
+    "end_sec":1410.0,
+    "text":"or are you shutting them down?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1410.0,
+    "end_sec":1413.0,
+    "text":"Are you allowing yourself to be vulnerable around others",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1413.0,
+    "end_sec":1416.0,
+    "text":"or telling yourself that that's not it?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1416.0,
+    "end_sec":1419.0,
+    "text":"Like just the way that you're being with yourself,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1419.0,
+    "end_sec":1423.0,
+    "text":"just the takes from time each day to reflect a little bit on that,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1423.0,
+    "end_sec":1426.0,
+    "text":"and that will then form a little bit of the foundation",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1426.0,
+    "end_sec":1429.0,
+    "text":"for where we kind of continue our journey together with this.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1429.0,
+    "end_sec":1430.0,
+    "text":"Okay.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1430.0,
+    "end_sec":1431.0,
+    "text":"How does that sound to you?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1431.0,
+    "end_sec":1432.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1432.0,
+    "end_sec":1434.0,
+    "text":"And what questions do you have?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1436.0,
+    "end_sec":1438.0,
+    "text":"Do you want me to write that down or do you want to do that?",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1438.0,
+    "end_sec":1440.0,
+    "text":"Yeah, you can write it, you know, you can handwrite it",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1440.0,
+    "end_sec":1443.0,
+    "text":"or you can write it in a computer or phone or whatever.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1443.0,
+    "end_sec":1444.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1444.0,
+    "end_sec":1448.0,
+    "text":"And you can either send me all of it or send me bits of it.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1448.0,
+    "end_sec":1451.0,
+    "text":"What I'm particularly looking for and really two things.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1451.0,
+    "end_sec":1454.0,
+    "text":"One, often just by putting a spotlight on these things,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1454.0,
+    "end_sec":1456.0,
+    "text":"they've become more obvious to us.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1456.0,
+    "end_sec":1457.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1457.0,
+    "end_sec":1459.0,
+    "text":"But also I'm looking for some of the themes and some of the weight,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1459.0,
+    "end_sec":1463.0,
+    "text":"some of the kind of patterns because often it goes from being a...",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1463.0,
+    "end_sec":1467.0,
+    "text":"I'm not being kind to myself to really seeing some of the examples of that,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1467.0,
+    "end_sec":1469.0,
+    "text":"and that allows us to be a bit more practical and tangible",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1469.0,
+    "end_sec":1471.0,
+    "text":"than in terms of working with it.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1471.0,
+    "end_sec":1472.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1472.0,
+    "end_sec":1476.0,
+    "text":"And that is, you know, I never think I'm good enough with anything I ever do.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1476.0,
+    "end_sec":1481.0,
+    "text":"So that is something that is a constant dialogue.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1481.0,
+    "end_sec":1482.0,
+    "text":"Yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1482.0,
+    "end_sec":1484.0,
+    "text":"I want to say as well,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1484.0,
+    "end_sec":1490.0,
+    "text":"the relationship we have with ourselves can change.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1490.0,
+    "end_sec":1496.0,
+    "text":"It's a product of how you were related to and how you've learnt to relate to yourself.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1496.0,
+    "end_sec":1500.0,
+    "text":"But the reason I know that can change is you've been very different with your kids",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1500.0,
+    "end_sec":1505.0,
+    "text":"than how your parents were with you and also how you've been with yourself.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1505.0,
+    "end_sec":1508.0,
+    "text":"So I know you have a kind heart.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1508.0,
+    "end_sec":1513.0,
+    "text":"I know you have tenderness and sensitivity and love and generosity.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1513.0,
+    "end_sec":1515.0,
+    "text":"Those things are there.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1515.0,
+    "end_sec":1517.0,
+    "text":"We don't need to cultivate those qualities.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1517.0,
+    "end_sec":1520.0,
+    "text":"We need to change how you're using those qualities",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1520.0,
+    "end_sec":1523.0,
+    "text":"and learn to use them towards yourself.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1523.0,
+    "end_sec":1525.0,
+    "text":"But then that voice is just saying to me,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1525.0,
+    "end_sec":1527.0,
+    "text":"but you've only done that.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1527.0,
+    "end_sec":1529.0,
+    "text":"It's not the real you.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1529.0,
+    "end_sec":1532.0,
+    "text":"The real you is nasty, vindictive, horrible.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1532.0,
+    "end_sec":1534.0,
+    "text":"We're getting to that.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1534.0,
+    "end_sec":1538.0,
+    "text":"That voice has had quite a lot of power up until now.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1538.0,
+    "end_sec":1539.0,
+    "text":"Oh yeah.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1539.0,
+    "end_sec":1541.0,
+    "text":"But just because it's had power up until now,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1541.0,
+    "end_sec":1543.0,
+    "text":"doesn't mean it's going to have power going forwards.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1543.0,
+    "end_sec":1546.0,
+    "text":"Any question, any other questions you've got for me today?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1546.0,
+    "end_sec":1549.0,
+    "text":"No, that's been great. Thank you.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1549.0,
+    "end_sec":1551.0,
+    "text":"Great. Thanks, Katie.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1551.0,
+    "end_sec":1553.0,
+    "text":"Thank you.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1555.0,
+    "end_sec":1560.0,
+    "text":"So after my first session today with Alex,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1560.0,
+    "end_sec":1567.0,
+    "text":"I'm feeling quite raw, quite exposed, I suppose,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1567.0,
+    "end_sec":1569.0,
+    "text":"quite vulnerable.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1569.0,
+    "end_sec":1572.0,
+    "text":"It's not a feeling that I'm particularly like.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1572.0,
+    "end_sec":1577.0,
+    "text":"But I think alongside that, I'm also feeling quite hopeful",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1577.0,
+    "end_sec":1581.0,
+    "text":"that maybe I can nail some of these issues.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1581.0,
+    "end_sec":1585.0,
+    "text":"And I'm also quite confident that he managed to sort of get to the",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1585.0,
+    "end_sec":1590.0,
+    "text":"nub of the issue quite quickly, which has given me confidence",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1590.0,
+    "end_sec":1593.0,
+    "text":"that I'm on the right track.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1593.0,
+    "end_sec":1597.0,
+    "text":"When he sort of pinpointed the fact that I'd struggled with",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1597.0,
+    "end_sec":1600.0,
+    "text":"relationships all my life, really, but the biggest",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1600.0,
+    "end_sec":1602.0,
+    "text":"relationship I've struggled with is with myself.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1602.0,
+    "end_sec":1605.0,
+    "text":"That felt good.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1605.0,
+    "end_sec":1610.0,
+    "text":"That felt that he'd really understood.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1610.0,
+    "end_sec":1614.0,
+    "text":"The idea of having to sit down each day and reflect",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1614.0,
+    "end_sec":1621.0,
+    "text":"on how I'm treating myself is an interesting one.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1621.0,
+    "end_sec":1624.0,
+    "text":"And I've done quite a bit of journaling in the past,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1624.0,
+    "end_sec":1629.0,
+    "text":"but it's always been a bit erratic and not very structured,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1629.0,
+    "end_sec":1631.0,
+    "text":"I think, I've just sort of...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1631.0,
+    "end_sec":1634.0,
+    "text":"It's been at moments of crisis or deep emotion",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1634.0,
+    "end_sec":1638.0,
+    "text":"where I've just sort of pulled out my emotions,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1638.0,
+    "end_sec":1640.0,
+    "text":"but I think this will be a bit more cohesive,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1640.0,
+    "end_sec":1644.0,
+    "text":"and it's something that I'm going to be aware of during the day,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1644.0,
+    "end_sec":1648.0,
+    "text":"and that little voice that's constantly niggling away,",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1648.0,
+    "end_sec":1652.0,
+    "text":"trying to bring me down.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1652.0,
+    "end_sec":1654.0,
+    "text":"It's a battle, you know, I do feel...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1654.0,
+    "end_sec":1658.0,
+    "text":"I view it quite often as a battle that I'm just constantly fighting",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1658.0,
+    "end_sec":1660.0,
+    "text":"this battle to try and...",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1660.0,
+    "end_sec":1663.0,
+    "text":"It's almost like it's two steps backwards, one step forward",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1663.0,
+    "end_sec":1665.0,
+    "text":"all the time in my life.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1665.0,
+    "end_sec":1668.0,
+    "text":"And that's what I want to try and really, really focus on.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1668.0,
+    "end_sec":1673.0,
+    "text":"So I think it will be a good exercise for me to do.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1676.0,
+    "end_sec":1681.0,
+    "text":"I hope you found this week's episodes of In Therapy Helpful.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1681.0,
+    "end_sec":1686.0,
+    "text":"This theme that we're exploring with Katie around our relationship with ourselves",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1686.0,
+    "end_sec":1688.0,
+    "text":"is so important.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1688.0,
+    "end_sec":1692.0,
+    "text":"It's the relationship at the heart of all other relationships in our life.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1692.0,
+    "end_sec":1696.0,
+    "text":"And it's often the relationship that we pay the least amount",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1696.0,
+    "end_sec":1698.0,
+    "text":"of time and attention to.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1698.0,
+    "end_sec":1701.0,
+    "text":"If you want to do the homework along with Katie,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1701.0,
+    "end_sec":1704.0,
+    "text":"please do head over to my Instagram accounts.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1704.0,
+    "end_sec":1707.0,
+    "text":"We've created a post specifically today,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1707.0,
+    "end_sec":1711.0,
+    "text":"which summarizes the steps that you can go through to start journaling",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1711.0,
+    "end_sec":1715.0,
+    "text":"and to start really using recording your inner experience",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1715.0,
+    "end_sec":1719.0,
+    "text":"as a way of building more self awareness.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1719.0,
+    "end_sec":1723.0,
+    "text":"Self awareness alone often isn't enough to change things.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1723.0,
+    "end_sec":1728.0,
+    "text":"It sometimes can be, but it's a really important building block and first step.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1728.0,
+    "end_sec":1732.0,
+    "text":"And if you haven't already, please do check out my brand new podcast",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1732.0,
+    "end_sec":1733.0,
+    "text":"Talking Therapy.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1733.0,
+    "end_sec":1739.0,
+    "text":"On Talking Therapy, I go deeper into some of the themes behind these episodes,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1739.0,
+    "end_sec":1743.0,
+    "text":"but also answer questions that you may have around some of the things",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1743.0,
+    "end_sec":1746.0,
+    "text":"that I say in the episodes, but also some of the themes that come up",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1746.0,
+    "end_sec":1749.0,
+    "text":"and some of the challenges the participants are facing.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1749.0,
+    "end_sec":1752.0,
+    "text":"If you'd like to ask a question for Talking Therapy,",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1752.0,
+    "end_sec":1757.0,
+    "text":"please post it below this video and either team will go through your questions",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1757.0,
+    "end_sec":1761.0,
+    "text":"and it may one make it into the podcast.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1761.0,
+    "end_sec":1764.0,
+    "text":"Next week on In Therapy, we're going to be catching up with Sally.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1764.0,
+    "end_sec":1767.0,
+    "text":"If you remember Sally from season one, we're going to be finding out",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1767.0,
+    "end_sec":1773.0,
+    "text":"how she's doing and helping her progress the next steps along on her journey.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1773.0,
+    "end_sec":1777.0,
+    "text":"Here's a taste of what's coming up next week.",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1777.0,
+    "end_sec":1781.0,
+    "text":"How have things been in the sort of family context of your step down?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1781.0,
+    "end_sec":1784.0,
+    "text":"I haven't heard from him.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1784.0,
+    "end_sec":1785.0,
+    "text":"Nothing.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1785.0,
+    "end_sec":1788.0,
+    "text":"Just send me a message, fuck's sake, it's not difficult.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1788.0,
+    "end_sec":1791.0,
+    "text":"It doesn't even have to ring me, just send me a message.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1791.0,
+    "end_sec":1792.0,
+    "text":"How does that feel?",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1792.0,
+    "end_sec":1799.0,
+    "text":"Yeah, it is quite hurtful, but he's obviously busy with his woman.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1799.0,
+    "end_sec":1802.0,
+    "text":"I'm not asked about me.",
+    "speaker":"SPEAKER_01"
+  },
+  {
+    "start_sec":1802.0,
+    "end_sec":1806.0,
+    "text":"Or put differently, he is asked about you, but his pain is so great",
+    "speaker":"SPEAKER_00"
+  },
+  {
+    "start_sec":1806.0,
+    "end_sec":1809.0,
+    "text":"that I don't know how else to deal with that.",
+    "speaker":"SPEAKER_00"
+  }
+]
